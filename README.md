@@ -8,10 +8,8 @@
 
 <br />
 
-<img align="left" alt="Noura's Github Stats" src="https://github-readme-stats.vercel.app/api?username=andriisem&show_icons=true&hide_border=true" />
 
 [website]: https://www.andriisem.com/
-[twitter]: https://twitter.com/_andriisem
 [instagram]: https://instagram.com/andriisem
 [linkedin]: https://linkedin.com/in/andriisem
 
